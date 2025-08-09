@@ -1,11 +1,13 @@
 // express.js server
 // server is a brain
 
+// to hide sensitive information
 require('dotenv').config()
 const express = require('express')
 // import express from "express"
 
 const app = express()
+// creating an instance
 const port = 4000
 
 
@@ -52,6 +54,10 @@ app.get('/github', (req, res) =>{
 
 app.get('/', (req, res) => {
     res.send('Hello World!')
+})
+
+app.get('/satya', (req, res) => {
+    res.send('Hello Satyaa!')
 })
 
 
